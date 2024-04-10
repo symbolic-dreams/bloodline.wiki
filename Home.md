@@ -10,5 +10,4 @@
 * https://www.tilengine.org/
 * https://developer.mozilla.org/en-US/docs/Games/Techniques/Tilemaps
 * https://search.brave.com/search?q=actionscript+2D+tile+engine+tutorial&source=web
-* https://www.gamedev.net/forums/topic/522096-drawing-tile-engine-fast-with-flash-actionscript-3/
 * https://doc.mapeditor.org/en/stable/manual/introduction/
